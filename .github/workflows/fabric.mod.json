@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "hxclient",
+  "version": "${version}",
+  "name": "HX Client",
+  "description": "Wlasny klient na Fabric 1.21.11",
+  "authors": ["user"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.hx.HxClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
